@@ -1,4 +1,4 @@
-package com.example.contacts_manager
+package com.orbitcontacts.app
 
 import io.flutter.embedding.android.FlutterActivity
 
