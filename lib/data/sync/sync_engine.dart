@@ -56,6 +56,7 @@ class SyncEngine {
   bool _flushing = false;
   bool _flushRequested = false;
   bool _ignoreScheduleOnce = false;
+  bool? _lastOnline;
   int _networkFailures = 0;
   int _scheduleToken = 0;
 
@@ -65,7 +66,10 @@ class SyncEngine {
     if (_started || _disposed) return;
     _started = true;
     _connectivitySubscription = _connectivity.onStatusChange.listen((online) {
-      if (_disposed || !online) return;
+      if (_disposed) return;
+      final wasOnline = _lastOnline;
+      _lastOnline = online;
+      if (!online || wasOnline != false) return;
       _networkFailures = 0;
       unawaited(flush(ignoreSchedule: true));
     });
