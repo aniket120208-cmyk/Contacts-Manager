@@ -32,11 +32,13 @@ An offline-first Contacts Manager built with Flutter for the Flutter Developer t
 
 | Item | Where |
 | --- | --- |
-| Debug APK (Android) | [GitHub Release — `v1.0.0`](https://github.com/aniket120208-cmyk/Contacts-Manager/releases/tag/v1.0.0) |
-| Screen recording (60–90s walkthrough) | [GitHub Release assets / `demo/orbit-contacts-demo.mp4`](https://github.com/aniket120208-cmyk/Contacts-Manager/releases/tag/v1.0.0) |
+| Debug APK (Android) | [GitHub Release `v1.0.0`](https://github.com/aniket120208-cmyk/Contacts-Manager/releases/download/v1.0.0/app-debug.apk) |
+| Screen recording (88 s walkthrough, 720×1600) | [`demo/orbit-contacts-demo.mp4`](demo/orbit-contacts-demo.mp4) · [release asset](https://github.com/aniket120208-cmyk/Contacts-Manager/releases/download/v1.0.0/orbit-contacts-demo.mp4) |
 | Screenshots | [`docs/screenshots/`](docs/screenshots/) |
 
-The recording walks through: first launch and paginated list, debounced search, sort by city, opening a profile, creating a contact offline, editing it while still unsynced, deleting a contact with optimistic removal, the Sync centre showing pending/failed rows, reconnecting and watching the queue drain, and toggling the persisted dark theme.
+All screenshots and the recording were captured on the Android 16 (API 36) emulator running the debug APK.
+
+The recording walks through: paginated list scrolling (20 → 40 contacts loaded), debounced search ("emily" → 2 matches), clearing search, switching sort to city and back to name, opening a profile and scrolling its sections, turning on airplane mode (offline banner), creating **Maya Patel** while offline (snackbar, "1 pending" badge), the Sync centre pending card, turning airplane mode off and watching the queue flush automatically into "All caught up", editing Maya to add a company, and deleting her with confirmation, optimistic removal and the "Maya Patel deleted" snackbar.
 
 Screenshots:
 
